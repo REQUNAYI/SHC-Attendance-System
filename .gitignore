@@ -1,0 +1,38 @@
+# Virtual env
+venv/
+
+# Logs
+*.log
+logs/
+
+# System / temp
+__pycache__/
+
+# Personal folders (ignore if not part of project)
+Documents/
+Downloads/
+Desktop/
+Music/
+Pictures/
+Videos/
+Public/
+Templates/
+.cache/
+.config/
+.local/
+.pki/nssdb/
+.ssh/
+.Xauthority
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.selected_editor
+.sudo_as_admin_successful
+.viminfo
+.xsession-errors
+.xsession-errors.old
+
+
+# Specific files
+nfc_log.txt

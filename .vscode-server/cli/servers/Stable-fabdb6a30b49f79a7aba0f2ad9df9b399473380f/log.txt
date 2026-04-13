@@ -1,0 +1,20 @@
+*
+* Visual Studio Code Server
+*
+* By using the software, you agree to
+* the Visual Studio Code Server License Terms (https://aka.ms/vscode-server-license) and
+* the Microsoft Privacy Statement (https://privacy.microsoft.com/en-US/privacystatement).
+*
+Server bound to /tmp/code-a317f6a6-0276-4c80-be8a-1aaea106c4b3
+Extension host agent listening on /tmp/code-a317f6a6-0276-4c80-be8a-1aaea106c4b3
+
+[10:47:55] 
+
+
+
+
+[10:47:55] Extension host agent started.
+[10:47:55] [<unknown>][2cb0704d][ManagementConnection] Unknown reconnection token (never seen).
+[10:48:05] [<unknown>][26663135][ExtensionHostConnection] New connection established.
+[10:48:05] [<unknown>][26663135][ExtensionHostConnection] <4200> Launched Extension Host Process.
+[10:48:05] [<unknown>][dfd6e517][ManagementConnection] New connection established.

@@ -1,0 +1,28 @@
+*
+* Visual Studio Code Server
+*
+* By using the software, you agree to
+* the Visual Studio Code Server License Terms (https://aka.ms/vscode-server-license) and
+* the Microsoft Privacy Statement (https://privacy.microsoft.com/en-US/privacystatement).
+*
+Server bound to /tmp/code-656eb864-f3a0-447b-a97c-bcd98257149f
+Extension host agent listening on /tmp/code-656eb864-f3a0-447b-a97c-bcd98257149f
+
+[19:22:15] 
+
+
+
+
+[19:22:15] Extension host agent started.
+[19:22:15] [<unknown>][c656231b][ManagementConnection] New connection established.
+[19:22:15] [<unknown>][6d29a048][ExtensionHostConnection] New connection established.
+[19:22:15] [<unknown>][6d29a048][ExtensionHostConnection] <4853> Launched Extension Host Process.
+[19:22:26] [<unknown>][c656231b][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[19:22:26] [<unknown>][6d29a048][ExtensionHostConnection] <4853> Extension Host Process exited with code: 0, signal: null.
+Cancelling previous shutdown timeout
+[19:22:26] Cancelling previous shutdown timeout
+Last EH closed, waiting before shutting down
+[19:22:26] Last EH closed, waiting before shutting down
+[19:22:33] [<unknown>][1fc342bc][ExtensionHostConnection] New connection established.
+[19:22:33] [<unknown>][1fc342bc][ExtensionHostConnection] <5023> Launched Extension Host Process.
+[19:22:33] [<unknown>][44f020cc][ManagementConnection] New connection established.

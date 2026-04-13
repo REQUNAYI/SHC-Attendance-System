@@ -1,0 +1,6 @@
+{
+    "remote.SSH.remotePlatform": {
+        "10.0.1.10": "linux",
+        "10.0.1.98": "linux"
+    }
+}
